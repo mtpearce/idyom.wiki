@@ -1,4 +1,4 @@
-Based on [Pearce (2005](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) especially Table 5.2, p 80 and the relevant source code - mostly in the subdirectory <code>viewpoints</code>. Entry order is based on category, then order of appearance in source file.
+Based on [Pearce (2005)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) especially Table 5.2, p 80 and the relevant source code - mostly in the subdirectory <code>viewpoints</code>. Entry order is based on category, then order of appearance in source file.
 
 # Basic Viewpoints 
 
