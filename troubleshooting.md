@@ -58,7 +58,7 @@ Alternatively, to connect to an existing local MySQL database:
 
 See the [CLSQL documentation](http://clsql.kpe.io/manual/) for more on [connect](http://clsql.kpe.io/manual/connect.html) and [supported databases](http://clsql.kpe.io/manual/prerequisites.html#idp8251808).
 
-## Problems loading foreign database libraries:
+## Problems loading foreign database libraries
 
 Depending on how your system is configured, <code>clsql:connect</code> may give a "Couldn't load foreign libraries" error.  In this case, you
 need to [tell CLSQL where it can find these libraries](http://clsql.kpe.io/manual/appendix.html#foreignlibs). For example: 
