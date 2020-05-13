@@ -10,7 +10,7 @@ The top-level point of entry is <code>idyom:idyom</code>, which has three requir
 * `target-viewpoints`: a list of basic viewpoints to predict, e.g. '(cpitch) or '(cpitch onset)
 * `source-viewpoints`: a list of viewpoints to use in prediction, e.g. '((cpintfref cpint) ioi) to use two viewpoints: cpintfref linked with cpint and ioi; or '(cpintfref cpint ioi) to use three unlinked viewpoints: cpintfref, cpint, and ioi
 
-** Note that passing <code>:select</code> will trigger viewpoint selection (see further options below)**
+**NB:** that passing <code>:select</code> will trigger viewpoint selection (see further options below).
 
 See the [[List of viewpoints|Viewpoint list]] for a description of the various viewpoints available in IDyOM.  
 
