@@ -6,9 +6,9 @@ The top-level point of entry is <code>idyom:idyom</code>, which has three requir
 
 ### Required parameters
 
-* @dataset-id@: a dataset id, (an integer, e.g., 0)
-* @target-viewpoints@: a list of basic viewpoints to predict, e.g. '(cpitch) or '(cpitch onset)
-* @source-viewpoints@: a list of viewpoints to use in prediction, e.g. '((cpintfref cpint) ioi) to use two viewpoints: cpintfref linked with cpint and ioi; or '(cpintfref cpint ioi) to use three unlinked viewpoints: cpintfref, cpint, and ioi
+* `dataset-id`: a dataset id, (an integer, e.g., 0)
+* `target-viewpoints`: a list of basic viewpoints to predict, e.g. '(cpitch) or '(cpitch onset)
+* `source-viewpoints`: a list of viewpoints to use in prediction, e.g. '((cpintfref cpint) ioi) to use two viewpoints: cpintfref linked with cpint and ioi; or '(cpintfref cpint ioi) to use three unlinked viewpoints: cpintfref, cpint, and ioi
 
 ** Note that passing <code>:select</code> will trigger viewpoint selection (see further options below)**
 
@@ -51,19 +51,19 @@ This predicts the pitch values in dataset 18 (containing 8 short melodies), base
 
 See [Pearce (2005, chapter 6)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) for further description and explanation of these parameters.
 
-* @models@: the type of IDyOM model to use.  Options are:
-** @:stm@ - short-term model only, trained on the current composition.
-** @:ltm@ - long-term model only, trained on the pretraining and resampling training data.
-** @:ltm+@ - the long-term model, with additional incremental training on the test set;
-** @:both@ - a combination of :stm and :ltm;
-** @:both+@ -  a combination of :stm and :ltm+ (this is the default).
+* `models`: the type of IDyOM model to use.  Options are:
+** `:stm` - short-term model only, trained on the current composition.
+** `:ltm` - long-term model only, trained on the pretraining and resampling training data.
+** `:ltm+` - the long-term model, with additional incremental training on the test set;
+** `:both` - a combination of :stm and :ltm;
+** `:both+` -  a combination of :stm and :ltm+ (this is the default).
 
-The LTM and STM can be configured using the @ltmo@ and @stmo@ parameters.  These accept a property list with the following properties - the defaults are used if a property is omitted or no parameter list is supplied:
+The LTM and STM can be configured using the `ltmo` and `stmo` parameters.  These accept a property list with the following properties - the defaults are used if a property is omitted or no parameter list is supplied:
 
-* @:order-bound@: an integer indicating the bound on the order of the model, i.e. the number of past events used by the model.  The default is @nil@, no bound.
-* @:mixtures@: whether to use mixtures for the model. (Default @t@).
-* @:update-exclusion@: whether to use update exclusion. (LTM default @nil@, STM default @t@.)
-* @:escape@: the model's escape method.  One of @:a :b :c :d :x@.  (LTM default @:c@, STM default @:x@.)
+* `:order-bound`: an integer indicating the bound on the order of the model, i.e. the number of past events used by the model.  The default is `nil`, no bound.
+* `:mixtures`: whether to use mixtures for the model. (Default `t`).
+* `:update-exclusion`: whether to use update exclusion. (LTM default `nil`, STM default `t`.)
+* `:escape`: the model's escape method.  One of `:a :b :c :d :x`.  (LTM default `:c`, STM default `:x`.)
 
 For example, the following command would combine the STM and LTM, without incremental training for the latter and an STM order bound of 4:
 
@@ -75,11 +75,11 @@ CL-USER> (idyom:idyom 1 '(cpitch) '(cpitch) :models :both :stmo '(:order-bound 4
 
 When using IDyOM to estimate note IC for a given dataset, the long-term models can be trained on other datasets (pretraining) and/or on the current dataset, i.e. via resampling (cross-validation).  In the latter case, the dataset is partitioned into a training set (used to train the LTMs) and a test set (for which note IC is computed).  This split is called a fold, and the modelling process can be repeated with a number of different folds in order to model the entire dataset.
 
-* @pretraining-ids@: a list of dataset ids used to pretrain the long-term models (done before resampling). Note that if pretraining-ids are supplied for an STM (i.e., <code> :models :stm</code>) the pretraining datasets are used to set the viewpoint domains (alphabet) for the models although not for training the models themselves (because they are short-term models).
-* @k@: the number of resampling (cross-validation) folds to use.  The default value is 10.
-** @1@ = no resampling, but also no training set unless the models are pretrained; 
-** @:full@ = as many folds as there are compositions in the dataset
-* @resampling-indices@: a list of numbers designating which resampling folds to use, i.e. a subset of @[0, 1, ..., k - 1]@.  By default, all folds are used.
+* `pretraining-ids`: a list of dataset ids used to pretrain the long-term models (done before resampling). Note that if pretraining-ids are supplied for an STM (i.e., <code> :models :stm</code>) the pretraining datasets are used to set the viewpoint domains (alphabet) for the models although not for training the models themselves (because they are short-term models).
+* `k`: the number of resampling (cross-validation) folds to use.  The default value is 10.
+** `1` = no resampling, but also no training set unless the models are pretrained; 
+** `:full` = as many folds as there are compositions in the dataset
+* `resampling-indices`: a list of numbers designating which resampling folds to use, i.e. a subset of `[0, 1, ..., k - 1]`.  By default, all folds are used.
 
 **NB**: cross-validation only applies to the dataset being analysed (i.e., the one specified by the <code>dataset-id</code> argument). If a value of k=1 is supplied, the long-term models are not trained, unless a pretraining set is used.
 
@@ -87,16 +87,16 @@ When using IDyOM to estimate note IC for a given dataset, the long-term models c
 
 Instead of specifying the source viewpoints directly, IDyOM will undergo automatic viewpoint selection when the source viewpoint supplied is <code>:select</code>. This triggers a hill-climbing procedure that identifies the combination of source viewpoints which minimizes the mean information content of the specified dataset. The following parameters only have an effect when the source viewpoint supplied is <code>:select</code>. 
 
-* @basis@: Identifies a set of viewpoints to be used in viewpoint selection, i.e. it will attempt to find the 'best' viewpoint system combining these, including by linking them. If :basis is excluded, the default (:auto) basis set is used. The parameter can be a list or one of the following keywords:
-** @:pitch-full@ - The basis is a list of viewpoints useful for predicting pitch in Western music: cpitch, cpitch-class, tessitura, cpint, cpint-size, cpcint, cpcint-size, contour, newcontour, cpintfip, cpintfref, inscale.
-** @:pitch-short@ - A shorter version of the above: cpitch, cpint, contour, cpintfref.
-** @:bioi@ - For predicting Inter-Onset Interval (IOI): bioi, bioi-ratio, bioi-contour.
-** @:onset@ - For predicting onset: onset, ioi, ioi-ratio, ioi-contour, metaccent
-** @:auto@ - the basis is chosen to be the set of viewpoints that are defined in terms of one or more of the target viewpoints.  This is the default.
-* @dp@: the number of decimal places to use when comparing information contents in viewpoint selection.  Full floating point precision is used if this is @nil@ (the default)
-* @max-links@: the maximum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2. 
-* @min-links@: the minimum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2 (e.g., :max-links 3 :min-links 3 would consider only links of three viewpoints, no more and no less). 
-* @viewpoint-selection-output@: a filepath to write output for every viewpoint system considered during viewpoint selection. The default is nil meaning that no files are written.
+* `basis`: Identifies a set of viewpoints to be used in viewpoint selection, i.e. it will attempt to find the 'best' viewpoint system combining these, including by linking them. If :basis is excluded, the default (:auto) basis set is used. The parameter can be a list or one of the following keywords:
+** `:pitch-full` - The basis is a list of viewpoints useful for predicting pitch in Western music: cpitch, cpitch-class, tessitura, cpint, cpint-size, cpcint, cpcint-size, contour, newcontour, cpintfip, cpintfref, inscale.
+** `:pitch-short` - A shorter version of the above: cpitch, cpint, contour, cpintfref.
+** `:bioi` - For predicting Inter-Onset Interval (IOI): bioi, bioi-ratio, bioi-contour.
+** `:onset` - For predicting onset: onset, ioi, ioi-ratio, ioi-contour, metaccent
+** `:auto` - the basis is chosen to be the set of viewpoints that are defined in terms of one or more of the target viewpoints.  This is the default.
+* `dp`: the number of decimal places to use when comparing information contents in viewpoint selection.  Full floating point precision is used if this is `nil` (the default)
+* `max-links`: the maximum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2. 
+* `min-links`: the minimum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2 (e.g., :max-links 3 :min-links 3 would consider only links of three viewpoints, no more and no less). 
+* `viewpoint-selection-output`: a filepath to write output for every viewpoint system considered during viewpoint selection. The default is nil meaning that no files are written.
 
 ### Output parameters
 
