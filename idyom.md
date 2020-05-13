@@ -88,11 +88,11 @@ When using IDyOM to estimate note IC for a given dataset, the long-term models c
 Instead of specifying the source viewpoints directly, IDyOM will undergo automatic viewpoint selection when the source viewpoint supplied is <code>:select</code>. This triggers a hill-climbing procedure that identifies the combination of source viewpoints which minimizes the mean information content of the specified dataset. The following parameters only have an effect when the source viewpoint supplied is <code>:select</code>. 
 
 * `basis`: Identifies a set of viewpoints to be used in viewpoint selection, i.e. it will attempt to find the 'best' viewpoint system combining these, including by linking them. If :basis is excluded, the default (:auto) basis set is used. The parameter can be a list or one of the following keywords:
-** `:pitch-full` - The basis is a list of viewpoints useful for predicting pitch in Western music: cpitch, cpitch-class, tessitura, cpint, cpint-size, cpcint, cpcint-size, contour, newcontour, cpintfip, cpintfref, inscale.
-** `:pitch-short` - A shorter version of the above: cpitch, cpint, contour, cpintfref.
-** `:bioi` - For predicting Inter-Onset Interval (IOI): bioi, bioi-ratio, bioi-contour.
-** `:onset` - For predicting onset: onset, ioi, ioi-ratio, ioi-contour, metaccent
-** `:auto` - the basis is chosen to be the set of viewpoints that are defined in terms of one or more of the target viewpoints.  This is the default.
+   - `:pitch-full` - The basis is a list of viewpoints useful for predicting pitch in Western music: cpitch, cpitch-class, tessitura, cpint, cpint-size, cpcint, cpcint-size, contour, newcontour, cpintfip, cpintfref, inscale.
+   - `:pitch-short` - A shorter version of the above: cpitch, cpint, contour, cpintfref.
+   - `:bioi` - For predicting Inter-Onset Interval (IOI): bioi, bioi-ratio, bioi-contour.
+   - `:onset` - For predicting onset: onset, ioi, ioi-ratio, ioi-contour, metaccent
+   - `:auto` - the basis is chosen to be the set of viewpoints that are defined in terms of one or more of the target viewpoints.  This is the default.
 * `dp`: the number of decimal places to use when comparing information contents in viewpoint selection.  Full floating point precision is used if this is `nil` (the default)
 * `max-links`: the maximum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2. 
 * `min-links`: the minimum number of links to use when creating linked viewpoints in viewpoint selection.  The default is 2. It should not be lower than 2 (e.g., :max-links 3 :min-links 3 would consider only links of three viewpoints, no more and no less). 
@@ -101,12 +101,12 @@ Instead of specifying the source viewpoints directly, IDyOM will undergo automat
 ### Output parameters
 
 * <code>output-path</code>: a string indicating a directory in which to write the output 
-** see [[IDyOM output]] for an explanation of the output files
-** if a value of <code>nil</code> is given, information content (IC) is written to the console (see example below)
+   - see [[IDyOM output]] for an explanation of the output files
+   - if a value of <code>nil</code> is given, information content (IC) is written to the console (see example below)
 * <code>detail</code>: an integer which determines how the information content is averaged in the output: 
-** 1: averaged over the entire dataset 
-** 2: and also averaged over each composition 
-** 3: and also with raw IC values for each event in each composition
+   - 1: averaged over the entire dataset 
+   - 2: and also averaged over each composition 
+   - 3: and also with raw IC values for each event in each composition
 * <code>overwrite</code>: whether to overwrite an existing output file if it exists. Default is not to overwrite (<code>nil</code>), pass 
 <code>t</code> to overwrite output files.
 
@@ -115,9 +115,9 @@ Instead of specifying the source viewpoints directly, IDyOM will undergo automat
 ### Caching parameters
 
 * <code>use-resampling-set-cache?</code> a Boolean (t/nil) to specify whether to cache resampling sets
-** default: t (so that the random division of the dataset into k-folds is stored and reused)
+    - default: t (so that the random division of the dataset into k-folds is stored and reused)
 * <code>use-ltms-cache?</code> a Boolean (t/nil) controlling whether long-term models are stored and reused
-** default: t
+    - default: t
 
 ## Examples
 
