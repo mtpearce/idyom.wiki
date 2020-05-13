@@ -14,9 +14,9 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
 
 This documentation is designed to help with the development of IDyOM.
 
-* [[Development roadmap|roadmap]]
 * [[Code Architecture|code]]
 * [[Adding viewpoints|adding-viewpoints]]
 * The [[ppm-star]] package
 * The [[resampling]] package
+* [[Development roadmap|roadmap]]
 
