@@ -52,11 +52,11 @@ This predicts the pitch values in dataset 18 (containing 8 short melodies), base
 See [Pearce (2005, chapter 6)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) for further description and explanation of these parameters.
 
 * `models`: the type of IDyOM model to use.  Options are:
-** `:stm` - short-term model only, trained on the current composition.
-** `:ltm` - long-term model only, trained on the pretraining and resampling training data.
-** `:ltm+` - the long-term model, with additional incremental training on the test set;
-** `:both` - a combination of :stm and :ltm;
-** `:both+` -  a combination of :stm and :ltm+ (this is the default).
+    - `:stm` - short-term model only, trained on the current composition.
+    - `:ltm` - long-term model only, trained on the pretraining and resampling training data.
+    - `:ltm+` - the long-term model, with additional incremental training on the test set;
+    - `:both` - a combination of :stm and :ltm;
+    - `:both+` -  a combination of :stm and :ltm+ (this is the default).
 
 The LTM and STM can be configured using the `ltmo` and `stmo` parameters.  These accept a property list with the following properties - the defaults are used if a property is omitted or no parameter list is supplied:
 
@@ -77,11 +77,11 @@ When using IDyOM to estimate note IC for a given dataset, the long-term models c
 
 * `pretraining-ids`: a list of dataset ids used to pretrain the long-term models (done before resampling). Note that if pretraining-ids are supplied for an STM (i.e., <code> :models :stm</code>) the pretraining datasets are used to set the viewpoint domains (alphabet) for the models although not for training the models themselves (because they are short-term models).
 * `k`: the number of resampling (cross-validation) folds to use.  The default value is 10.
-** `1` = no resampling, but also no training set unless the models are pretrained; 
-** `:full` = as many folds as there are compositions in the dataset
+    - `1` = no resampling, but also no training set unless the models are pretrained; 
+    - `:full` = as many folds as there are compositions in the dataset
 * `resampling-indices`: a list of numbers designating which resampling folds to use, i.e. a subset of `[0, 1, ..., k - 1]`.  By default, all folds are used.
 
-**NB**: cross-validation only applies to the dataset being analysed (i.e., the one specified by the <code>dataset-id</code> argument). If a value of k=1 is supplied, the long-term models are not trained, unless a pretraining set is used.
+**NB:** cross-validation only applies to the dataset being analysed (i.e., the one specified by the <code>dataset-id</code> argument). If a value of k=1 is supplied, the long-term models are not trained, unless a pretraining set is used.
 
 ### Viewpoint selection parameters
 
