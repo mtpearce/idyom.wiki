@@ -15,4 +15,4 @@
         + [[Adding viewpoints]]
         + [[The ppm-star package]]
         + [[The resampling package]]
-        + [[The viewpoint-selection package]
+        + [[The viewpoint-selection package]]
