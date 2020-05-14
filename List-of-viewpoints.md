@@ -86,12 +86,15 @@ So called because they return a Boolean value testing whether a condition is sat
 
 So called because they return the value of any viewpoint at locations defined by a test viewpoint (and are undefined wherever the test viewpoint is false)
 
-* *thrbar* (cpitch onset): cpint % fib
-* *thrfiph* (cpitch onset): cpint % fiph
-* *thrliph* (cpitch onset): cpint % liph
-* *thrqu* (cpitch onset): cpint % crotchet
-* *thrtactus* (cpitch onset): cpint % tactus
-* *thrintfrefliph* (cpitch onset): cpintfref % liph
+* *thr-cpint-fib* (cpitch onset): cpint % fib
+* *thr-cpint-fiph* (cpitch onset): cpint % fiph
+* *thr-cpint-liph* (cpitch onset): cpint % liph
+* *thr-cpint-crotchet* (cpitch onset): cpint % crotchet
+* *thr-cpint-tactus* (cpitch onset): cpint % tactus
+* *thr-cpintfref-liph* (cpitch onset): cpintfref % liph
+* *thr-cpintfref-fib* (cpitch onset): cpintfref % fib
+* *thr-cpint_cpintfref-liph* (cpitch onset): (cpint % cpintfref) % liph
+* *thr-cpint_cpintfref-fib* (cpitch onset): (cpint % cpintfref) % fib
 
 ## Linked viewpoints 
 
