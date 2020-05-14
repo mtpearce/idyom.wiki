@@ -10,13 +10,16 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
     - [[IDyOM Output|output]]
 * [[Troubleshooting|troubleshooting]]
 
-## Programmer documentation
+## Developer documentation
 
 This documentation is designed to help with the development of IDyOM.
 
 * [[Code Architecture|code]]
-* [[Adding viewpoints|adding-viewpoints]]
-* The [[ppm-star]] package
-* The [[resampling]] package
 * [[Development roadmap|roadmap]]
+* Specific modules:
+    - Viewpoints: [[Adding new viewpoints|adding-viewpoints]]
+    - Interface to the [[ppm-star]] package
+    - The [[resampling]] package
+    - The [[viewpoint-selection] package
+
 
