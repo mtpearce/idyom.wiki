@@ -1,5 +1,3 @@
-# The ppm-star package
- 
 This package implements the Prediction by Partial Match* statistical model (originally developed for lossless data compression). The package has its own simple interface and can be used independently of the other IDyOM machinery built on top of it. 
 
 ## `ppm:build-model`
