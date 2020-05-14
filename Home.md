@@ -10,8 +10,11 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
 * [[Database management]]
 * [[Working with viewpoints|viewpoints]]
     - [[List of viewpoints]]
-* [[Running IDyOM]]
+* Running IDyOM
+    - [[IDyOM Parameters]]
+    - [[IDyOM Examples]]
     - [[IDyOM Output]]
+    - [[Segmentation]]
 * [[Troubleshooting]]
 
 ## Developer documentation
