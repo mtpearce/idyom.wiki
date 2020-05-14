@@ -42,9 +42,9 @@ CL-USER>
 
 The output is a list of lists, one for each sequence in the list supplied to the function. Each of these lists is itself a list, composed of the symbol that appeared at that position in the sequence and a probability distribution reflecting the models predictions for that position. The probability of the symbol appearing at that location can be obtained by looking up the symbol in the probability distribution or one can use the distribution to compute the entropy (uncertainty) of the model's prediction at that location.
 
-An extended version of this simple function appears in <code>ppm-ui.lisp</code> as `ppm:ppm-predict`. 
+An extended version of this simple function appears in <code>ppm-ui.lisp</code> as `ppm:ppm-predict`.
 
-## `ppm:ngram-frequencies`
+## `ppm:ngram-frequencies`
 
 The code in <code>ppm-ui.lisp</code> also shows another example application: `ppm:ngram-frequencies`, which returns the n-gram counts of a given order (n) in a list of sequences composed from symbols in the supplied alphabet. Here are some examples: 
 
