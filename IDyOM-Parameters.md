@@ -10,7 +10,7 @@ The top-level point of entry is <code>idyom:idyom</code>, which has three requir
 
 **NB:** passing <code>:select</code> will trigger viewpoint selection (see further options below).
 
-See the [[List of viewpoints|Viewpoint list]] for a description of the various viewpoints available in IDyOM.  
+See the [[List of viewpoints]] for a description of the various viewpoints available in IDyOM.  
 
 A simple call to IDyOM would be:
 
