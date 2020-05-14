@@ -1,5 +1,3 @@
-# Running IDyOM 
-
 ## <code>*idyom:idyom*</code> 
 
 The top-level point of entry is <code>idyom:idyom</code>, which has three required arguments and a number of optional keyword arguments.
