@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Editing text files
 
 If you use a text editor like Textedit (on MacOS) to edit lisp code (e.g., in the <code>.sbclrc</code> or <code>.emacs</code> files), it can insert non-ascii characters for things like curved quotation marks (smart quotes) which won't work. This is one reason (of many) to use Emacs as an editor. You never know, you might find you like it! (Vim, nano, ed etc. will serve equally well depending on personal preference.)
