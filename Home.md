@@ -20,6 +20,6 @@ This documentation is designed to help with the development of IDyOM.
     - Viewpoints: [[Adding new viewpoints|adding-viewpoints]]
     - Interface to the [[ppm-star]] package
     - The [[resampling]] package
-    - The [[viewpoint-selection] package
+    - The [[viewpoint-selection]] package
 
 
