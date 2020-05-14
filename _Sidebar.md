@@ -1,18 +1,18 @@
 * [[Home]]
 
 * User documentation
-    - [[Installing and loading IDyOM|installation]]
-    - [[Database management|database]]
-    - [[Working with viewpoints|viewpoints]]
-        + [[List of viewpoints|viewpoint-list]]
-    - [[Running IDyOM|idyom]]
-        + [[IDyOM Output|output]]
-    - [[Troubleshooting|troubleshooting]]
+    - [[Installation]]
+    - [[Database management]]
+    - [[Viewpoints]]
+        + [[List of viewpoints]]
+    - [[Running IDyOM]]
+        + [[IDyOM Output]]
+    - [[Troubleshooting]]
 * Developer documentation
-    - [[Code Architecture|code]]
-    - [[Development roadmap|roadmap]]
+    - [[Code Architecture]]
+    - [[Development roadmap]]
     - Specific modules:
-        + Viewpoints: [[Adding new viewpoints|adding-viewpoints]]
-        + Interface to the [[ppm-star]] package
-        + The [[resampling]] package
-        + The [[viewpoint-selection] package
+        + [[Adding viewpoints]]
+        + [[The ppm-star package]]
+        + [[The resampling package]]
+        + [[The viewpoint-selection package]
