@@ -13,7 +13,7 @@ Each line in the file represents a note in a composition and each column represe
 
 *Musical properties of the event*
 
-These correspond to the basic viewpoints listed in the [[List of viewpoints|Viewpoint list]].
+These correspond to the basic viewpoints listed in the [[List of viewpoints]].
 
 * articulation
 * comma
