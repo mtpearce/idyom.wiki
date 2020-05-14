@@ -1,4 +1,4 @@
-Having [Installed and started IDyOM and connected to a database|Installation]], you can edit and examine the contents of the database and import/export data to/from it.
+Having [[Installed and started IDyOM and connected to a database|Installation]], you can edit and examine the contents of the database and import/export data to/from it.
 
 ## Importing data  
 
