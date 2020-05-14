@@ -1,5 +1,3 @@
-# Viewpoints
-
 Viewpoints are representations of musical structure. A number of functions are provided to help the user work with viewpoints and viewpoint data.
 
 The [[Viewpoint list|List of Viewpoints]] are described in [Pearce (2005)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) and implemented in the <code>idyom/viewpoints/</code> directory. It is quite easy to implement new viewpoints, the examples in the code and [[Adding Viewpoints]] should help you get started.
