@@ -9,7 +9,7 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
 * [[Installing and loading IDyOM and its prerequisites|Installation]]
 * [[Database management]]
 * [[Working with viewpoints|viewpoints]]
-    - [[List of viewpoints|viewpoint-list]]
+    - [[List of viewpoints]]
 * [[Running IDyOM|idyom]]
     - [[IDyOM Output|output]]
 * [[Troubleshooting|troubleshooting]]
