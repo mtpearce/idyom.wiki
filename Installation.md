@@ -1,5 +1,3 @@
-# Installing IDyOM and its prerequisites
-
 ## Summary
 
 1. Download [Steel Bank Common Lisp (SBCL)](http://www.sbcl.org/platform-table.html) and [install it](http://www.sbcl.org/getting.html).
