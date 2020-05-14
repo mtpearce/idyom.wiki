@@ -1,3 +1,7 @@
+IDyOM (Information Dynamics of Music) is a system for constructing multiple-viewpoint, variable-order Markov models for predictive modelling of probabilistic structure in symbolic, sequential auditory domains such as music. IDyOM acquires information about a domain through statistical learning and generates conditional probability distributions representing the estimated likelihood of each event in a sequence, plus associated information-theoretic measures, given the preceding context and prior short- and long-term training of the model.
+
+This wiki provide documentation for IDyOM users and developers.
+
 ## User documentation
 
 The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  For more information, see [Pearce (2005)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) (thesis.pdf in the distribution) and [other related publications](http://webprojects.eecs.qmul.ac.uk/marcusp/index.php?page=1).
