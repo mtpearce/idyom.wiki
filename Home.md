@@ -12,8 +12,8 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
     - [[List of viewpoints]]
 * Running IDyOM
     - [[IDyOM Parameters]]
-    - [[IDyOM Examples]]
     - [[IDyOM Output]]
+    - [[IDyOM Examples]]
     - [[Segmentation]]
 * [[Troubleshooting]]
 
