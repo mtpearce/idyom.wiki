@@ -1,21 +1,25 @@
-## Identifying melodic grouping boundaries (Pearce et al., 2010, *Perception*, 39, 1367-1391). 
+## Identifying melodic grouping boundaries
 
-This involves applying a peak-picking algorithm to the output of <code>idyom</code>. For example,
+This app applies a peak-picking algorithm to the output of <code>idyom</code> to identify grouping boundaries at points of high information content (or low conditional probability). Internally, a '1' indicates that the event follows a predicted grouping boundary (e.g., the first event in a new phrase) while a '0' indicates that this is not the case.
+
+For more information see: 
+
+> Pearce, M. T., Müllensiefen, D., & Wiggins, G. (2010). [The role of expectation and probabilistic learning in auditory boundary perception: A model comparison.](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/PearceEtAlPerception2010.pdf) _Perception_, 39, 1367-1391. 
+
+The following is an example: 
 
 ```
-CL-USER> (multiple-value-bind (d1 d2 d3) 
-             (idyom:idyom 19 '(cpitch) '(cpitch) :k 6 :pretraining-ids '(3) :models :both+)
-           (declare (ignore d1 d2))
-           (mapcar #'segmentation:peak-picker d3))
-((0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0)
- (0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0
-  0 0 0 0 0 0 1 0 0)
- (0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0)
- (0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-  0 0 0 0 0 0 0 0 0 0 0 0 0 0)
- (0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
- (0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0))
+CL-USER> (segmentation:idyom-segmentation 8 '(cpitch bioi deltast) '(cpitch bioi deltast) :models :ltm :threshold 1.5)
+--------------------------------------
+|       | Positives Negatives |       |
+--------------------------------------
+| True  | 4844      67223     | 72067 |
+| False | 1925      4963      | 6888  |
+--------------------------------------
+|       | 6769      72186     | 78955 |
+--------------------------------------
+Precision = 0.72; Recall = 0.49; F_1 = 0.58
+Mean Precision = 0.75; Mean Recall = 0.51; Mean F_1 = 0.59
+NIL
 CL-USER> 
 ```
-
-In the output, a one indicates that the event follows a predicted grouping boundary (e.g., the first event in a new phrase) while a zero indicates that this is not the case.
