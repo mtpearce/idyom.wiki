@@ -184,4 +184,6 @@ System 8; Mean Information Content: 1.86
 NIL
 ```
 
-Compare with [Conklin & Witten (1995, JNMR, table 4)](http://www.sc.ehu.es/ccwbayes/members/conklin/papers/jnmr95.pdf)
+Compare with Table 4 in: 
+
+> Conklin, D. and Witten, I. (1995). Multiple viewpoint systems for music prediction. _Journal of New Music Research_, 24(1), 51-73. 
