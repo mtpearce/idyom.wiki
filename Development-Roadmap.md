@@ -1,12 +1,5 @@
 This is a list of ideas for future development of IDyOM.
 
-* Efficiency
-    - concurrent processing
-    - memoizing
-    - Docker / webapp
-    - dynamic output 
-    - file-based input 
-
 * General Features
     - allow prediction over more than one dataset in `idyom:idyom`
     - modelling of harmonic movement (in development)
@@ -31,6 +24,13 @@ This is a list of ideas for future development of IDyOM.
     - allow user to specify specifying order and method of combination for these memory stores
     - allow user to specify some or all combination weights to be fixed 
     - possibly allow use of future or simultaneous context?
+
+* Efficiency
+    - concurrent processing
+    - memoizing
+    - Docker / webapp
+    - dynamic output 
+    - file-based input 
 
 * Documentation
      - create API documentation automatically from the docstrings in each package
