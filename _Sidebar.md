@@ -1,3 +1,5 @@
+* [[Home]]
+
 * User documentation
     - [[Installing and loading IDyOM|installation]]
     - [[Database management|database]]
