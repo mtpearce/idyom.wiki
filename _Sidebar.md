@@ -3,7 +3,8 @@
 * User documentation
     - [[Installation]]
     - [[Database management]]
-    - [[Viewpoints]]
+    - Multiple Viewpoints
+        + [[Introduction|Viewpoints]]
         + [[List of viewpoints]]
     - Running IDyOM
         + [[IDyOM Parameters]]
