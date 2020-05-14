@@ -5,8 +5,11 @@
     - [[Database management]]
     - [[Viewpoints]]
         + [[List of viewpoints]]
-    - [[Running IDyOM]]
+    - Running IDyOM
+        + [[IDyOM Parameters]]
         + [[IDyOM Output]]
+        + [[IDyOM Examples]] 
+        + [[Segmentation]]
     - [[Troubleshooting]]
 * Developer documentation
     - [[Code Architecture]]
