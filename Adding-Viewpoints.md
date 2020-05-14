@@ -1,5 +1,3 @@
-# Adding Viewpoints
-
 ## Basic viewpoints
 
 This shows the process of adding a basic viewpoint, using the <code>ornament</code> viewpoint as an example.
