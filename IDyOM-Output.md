@@ -1,5 +1,3 @@
-# IDyOM Output
-
 When used with the <code>:output-path</code> argument, the <code>idyom</code> function writes the output of the modelling to a file. The format is *space-separated values* which can be read directly into software such as R, matlab and excel for further analysis. The output differs depending on the degree of detail requested with the <code>detail</code> argument. The following describes the rows and columns at each level of detail.
 
 ## detail = 3 (Note level)
