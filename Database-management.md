@@ -2,7 +2,7 @@ Having [[Installed and started IDyOM and connected to a database|Installation]],
 
 ## Importing data  
 
-Before you can do anything you will need to import some data. Methods exist for **kern files (see [Kernscores](http://kern.ccarh.net)): 
+Before you can do anything you will need to import some data. Methods exist for **kern files (see [Kernscores](http://kern.ccarh.org)): 
 
 ```
 CL-USER> (idyom-db:import-data :krn "/home/mtpearce/research/data/kern/shanxi237/" "A test dataset" 31)
