@@ -36,14 +36,14 @@ Linux: <code>sudo apt-get install emacs</code>
 (ql:quickload "quicklisp-slime-helper")
 ```
 
-5. Remember to follow the instructions given by each of these commands. *In particular*, the final command prints some lines of code to copy and paste into the emacs configuration file called <code>.emacs</code> in your home directory. You must create this file and it is best to use Emacs as other text editors (e.g., TextEdit on MacOS) automatically insert non-ascii characters such as 'smart quotes' which won't work (see [[Troubleshooting]]). Also remember to replace "sbcl" with the full path to the SBCL program (e.g., "/usr/local/bin/sbcl" by default on MacOS and Linux). 
+5. Remember to follow the instructions given by each of these commands. *In particular*, the final command prints some lines of code to copy and paste into the emacs configuration file called <code>.emacs</code> in your home directory. You must create this file and it is best to use Emacs as other text editors (e.g., TextEdit on MacOS) automatically insert non-ascii characters such as 'smart quotes' which won't work (see [[Troubleshooting]]). Also remember to replace "sbcl" with the full path to the SBCL program (e.g., "/usr/local/bin/sbcl" by default on MacOS and Linux). I would recommend also setting the dynamic-space-size argument to reflect the amount of physical memory on your machine (in bytes). The example below gives an example for 16GB of physical memory.
 
 ```
 To use, add this to your ~/.emacs:
     
   (load (expand-file-name "~/quicklisp/slime-helper.el"))
   ;; Replace "sbcl" with the path to the SBCL program
-  (setq inferior-lisp-program "sbcl")
+  (setq inferior-lisp-program "/usr/local/bin/sbcl --dynamic-space-size 16384")
 ```
 
 6. open (or restart) Emacs, press Alt-x and type slime - you should now be running SBCL from within Emacs
