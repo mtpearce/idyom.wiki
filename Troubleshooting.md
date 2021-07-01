@@ -34,7 +34,7 @@ Then you have typed something that lisp doesn't like. Be sure to read the inform
 
 ## Removing cached long-term models and resampling configurations
 
-If you have changed the data corresponding to a given dataset id (e.g., deleted the dataset and imported a different collection of music with the same dataset id), then you will need to regenerate the cached resampling configuration and long-term models. The easiest way to do this is simply to delete the old files, as they will be regenerated on the next run. The cached long-term models are stored in the directory <code>~/idyom/data/models/</code> while the resampling sets are stored in <code>~/idyom/data/models</code>. Remember to save your resampling sets if you ever want to recreate exactly the same results as the data are randomly assigned to different folds in n-fold cross-validation when the resampling set is generated.
+If you have changed the data corresponding to a given dataset id (e.g., deleted the dataset and imported a different collection of music with the same dataset id), then you will need to regenerate the cached resampling configuration and long-term models. The easiest way to do this is simply to delete the old files, as they will be regenerated on the next run. The cached long-term models are stored in the directory <code>~/idyom/data/models/</code> while the resampling sets are stored in <code>~/idyom/data/resampling/</code>. Remember to save your resampling sets if you ever want to recreate exactly the same results as the data are randomly assigned to different folds in n-fold cross-validation when the resampling set is generated.
 
 ## Updating or reinstalling IDyOM
 
