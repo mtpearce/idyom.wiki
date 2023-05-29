@@ -67,6 +67,7 @@ Linux: <code>sudo apt-get install sqlite libsqlite3-dev</code>
 ;;; IDyOM
 (defun start-idyom ()
    (defvar *idyom-root* "/Users/marcusp/idyom/")
+   (defvar *idyom-message-detail-level* 1)
    (ql:quickload "idyom")
    (clsql:connect '("/Users/marcusp/idyom/db/database.sqlite") :if-exists :old :database-type :sqlite3))
 ```
