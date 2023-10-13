@@ -60,7 +60,7 @@ The full distribution is also recorded in columns named to represent both the ta
 Finally, the overall probability, information.content and entropy are recorded using the following columns:
 
 * probability
-* information.content
+* ic
 * entropy
 
 If there is only one target viewpoint, then these values will be equal to those for the single target viewpoint. If there is more than one target viewpoint then these reflect the joint probability distribution computed from the individual distributions for each target viewpoint.
