@@ -6,7 +6,7 @@
 4. (Optional) Install an SQL database - I recommend  [SQLite](http://www.sqlite.org/) which is already installed on most recent flavours of MacOS and Linux. See the [CLSQL Manual](http://clsql.b9.com/manual/) for information on other database systems you can use and how to access them from Common Lisp.
 5. Install and setup the IDyOM code itself.
 
-The following is a detailed description of each of these steps tested on MacOS 10.7.5 and Ubuntu 14.04 (GNU/Linux 3.13.0-24-generic x86_64). IDyOM has been successfully installed on Windows following a variation on the same basic steps but I don't have a Windows machine for verification and the simplest solution is likely to be a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box.
+The following is a detailed description of each of these steps tested on MacOS 10.7.5 and Ubuntu 14.04 (GNU/Linux 3.13.0-24-generic x86_64). IDyOM has been successfully installed on Windows following a variation on the same basic steps but I don't have a Windows machine for verification (an alternative is to use a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box).
 
 ## 1. Install SBCL
 
@@ -71,6 +71,7 @@ Linux: <code>sudo apt-get install sqlite libsqlite3-dev</code>
    (ql:quickload "idyom")
    (clsql:connect '("/Users/marcusp/idyom/db/database.sqlite") :if-exists :old :database-type :sqlite3))
 ```
+**On Windows only**, also add the line '(pushnew :windows *features*)' to the '.sbclrc' file.
 
 5. Restart Emacs, run Slime again (<code>Alt-x slime</code>) and type <code>(start-idyom)</code> at the prompt, <code>CL-USER></code>, to load IDyOM. The first time you run this, it will also download all the required third-party lisp libraries. See the [[Troubleshooting page|troubleshooting#Problems-loading-foreign-database-libraries ]] if you have a problem connecting to the database.
 6. The first time you run IDyOM, you must initialise the database by issuing the following command at the prompt (<code>CL-USER></code>):
