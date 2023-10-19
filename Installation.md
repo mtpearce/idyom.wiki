@@ -71,7 +71,7 @@ Linux: <code>sudo apt-get install sqlite libsqlite3-dev</code>
    (ql:quickload "idyom")
    (clsql:connect '("/Users/marcusp/idyom/db/database.sqlite") :if-exists :old :database-type :sqlite3))
 ```
-**On Windows only**, also add the line ```(pushnew :windows *features*)``` to the top of the '.sbclrc' file.
+**On Windows only**, also add the line ```(pushnew :windows \*features\*)``` to the top of the '.sbclrc' file.
 
 5. Restart Emacs, run Slime again (<code>Alt-x slime</code>) and type <code>(start-idyom)</code> at the prompt, <code>CL-USER></code>, to load IDyOM. The first time you run this, it will also download all the required third-party lisp libraries. See the [[Troubleshooting page|troubleshooting#Problems-loading-foreign-database-libraries ]] if you have a problem connecting to the database.
 6. The first time you run IDyOM, you must initialise the database by issuing the following command at the prompt (<code>CL-USER></code>):
