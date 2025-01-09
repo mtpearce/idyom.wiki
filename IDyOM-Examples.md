@@ -1,3 +1,6 @@
+
+See also the tutorial: [https://github.com/mtpearce/idyom-tutorial](https://github.com/mtpearce/idyom-tutorial)
+
 ### Mean melody IC
 
 To get mean information contents (IC) for each composition of dataset 0 in a list. The first value represents the average IC for the whole dataset, the second value is a list of average ICs for each composition in the dataset. If <code>:detail 3</code> is specified, then the output would contain a third list, containing lists of ICs for each event in each composition in the database.
