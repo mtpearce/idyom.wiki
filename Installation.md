@@ -77,7 +77,7 @@ Linux: <code>sudo apt-get install sqlite libsqlite3-dev</code>
 6. The first time you run IDyOM, you must initialise the database by issuing the following command at the prompt (<code>CL-USER></code>):
 
 ```
-(idyom-db:initialise-database)
+(db:initialise-database)
 ```
 
 **NB:** if you run this command later it will delete all the contents of your database, so only run it once.
