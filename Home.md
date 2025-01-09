@@ -2,6 +2,8 @@ IDyOM (Information Dynamics of Music) is a system for constructing multiple-view
 
 This wiki provides documentation for IDyOM users and developers.
 
+See also the tutorial: [https://github.com/mtpearce/idyom-tutorial](https://github.com/mtpearce/idyom-tutorial)
+
 ## User documentation
 
 The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  For more information, see [Pearce (2005)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) (thesis.pdf in the distribution) and [other related publications](http://webprojects.eecs.qmul.ac.uk/marcusp/index.php?page=1).
