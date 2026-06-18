@@ -81,6 +81,23 @@ When using IDyOM to estimate note IC for a given dataset, the long-term models c
 
 **NB:** cross-validation only applies to the dataset being analysed (i.e., the one specified by the <code>dataset-id</code> argument). If a value of k=1 is supplied, the long-term models are not trained, unless a pretraining set is used.
 
+### Texture parameters
+
+The <code>texture</code> parameter determines whether IDyOM models a monophonic melody or a sequence of harmonic slices.
+
+* `texture`: one of `:melody` or `:harmony`. The default is `:melody`.
+   - `:melody` extracts a melody (using the Skyline algorithm if necessary)
+   - `:harmony` extracts a sequence of harmonic slices using full expansion
+* `voices`: a list of voice numbers to use. If this is `nil` (the default), IDyOM extracts the melody corresponding to the voice of the first event when <code>:texture :melody</code> is used, or uses all voices when <code>:texture :harmony</code> is used.
+
+For example, the following command models harmony rather than melody:
+
+```
+CL-USER> (idyom:idyom 0 '(h-cpitch) '(root-pc pc-set) :texture :harmony)
+```
+
+See the [[List of viewpoints]] for the harmony viewpoints that are available with <code>:texture :harmony</code>.
+
 ### Viewpoint selection parameters
 
 Instead of specifying the source viewpoints directly, IDyOM will undergo automatic viewpoint selection when the source viewpoint supplied is <code>:select</code>. This triggers a hill-climbing procedure that identifies the combination of source viewpoints which minimizes the mean information content of the specified dataset. The following parameters only have an effect when the source viewpoint supplied is <code>:select</code>. 
@@ -116,4 +133,3 @@ Instead of specifying the source viewpoints directly, IDyOM will undergo automat
     - default: t (so that the random division of the dataset into k-folds is stored and reused)
 * <code>use-ltms-cache?</code> a Boolean (t/nil) controlling whether long-term models are stored and reused
     - default: t
-
