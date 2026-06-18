@@ -168,6 +168,16 @@ The selected viewpoint system with a mean IC of 3.6071105 is ((CPINT CONTOUR)
  (4.693487 3.7570174 3.8433042 5.2198052 5.3659387 3.8080502 4.2601147))
 ```
 
+### Harmony viewpoints
+
+To get mean information contents (IC) for each composition of dataset 0 using harmony viewpoints rather than a melodic reduction:
+
+```
+CL-USER> (idyom:idyom 0 '(h-cpitch) '(root-pc pc-set) :texture :harmony :detail 2)
+```
+
+If only certain voices are to be used in constructing the harmonic slices, these can be specified using the <code>:voices</code> argument.
+
 ### Conklin & Witten (1995)
 
 To simulate the experiments of Conklin & Witten (1995) 
