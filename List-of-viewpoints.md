@@ -26,6 +26,12 @@ _Additional viewpoints (since Pearce, 2005)_
 *  *comma:* 0 = no comma; 1 = comma (breath mark)
 *  *articulation:* 0 = no articulation mark; 1 = staccato; 2 = staccatissimo; 3 = sforzando; 4 = marcato
 
+_Additional basic viewpoint for harmony_
+
+When the <code>:texture</code> parameter is set to <code>:harmony</code>, the basic viewpoints onset, dur, keysig, mode, tempo, pulses and barlength are defined over harmonic slices, and the following additional basic viewpoint is available:
+
+* *h-cpitch:* Chromatic pitches in the harmonic slice, in ascending order.
+
 # Derived Viewpoints 
 
 ## Primitive derived viewpoints 
@@ -71,6 +77,65 @@ _Viewpoints based on the Implication Realisation model (Narmour, 1990; Krumhansl
 * *registral-return:*  (cpitch) If the last three notes form a move away from and then back to a pitch returns 3. If the returned to pitch is only a semitone away, returns 2, if a tone returns 1. Otherwise returns 0. The pitch contour must be an arch (\/ or /\), with a rising or falling contour or with any pitch repeated, this returns 0.
 * *proximity:* (cpitch) 6 minus the number of semitones in the last interval: 0 if the last interval is a tritone or greater; 1 for a perfect fourth; 4 for a tone; 6 for a unison.
 * *closure:*  (cpitch) Also based on the shape defined by the last 3 notes. Scores 1 point for a change of direction, 1 point for an interval that is more than a tone smaller than the preceding one (so score can be 0, 1, 2)
+
+_Additional viewpoints for harmony_
+
+These viewpoints are intended for use with <code>:texture :harmony</code>.
+
+_Harrison (2019, chs. 2, 4)_
+
+* *pi-chord:* (h-cpitch) - Chromatic pitches in a chord, in ascending order.
+* *pi-chord-type:* (h-cpitch) - pi-chord relative to the bass note.
+
+_Pitch-class viewpoints_
+
+* *h-cpitch-class:* (h-cpitch) - Harmonic pitch classes (h-cpitch modulo 12).
+* *pc-chord:* (h-cpitch) - Pitch-class chord with the bass note specified and duplicate pitch classes removed.
+* *pc-chord-type:* (h-cpitch) - pc-chord relative to the bass note (mod 12), in ascending order. This is equivalent to <code>pc-set-rel-bass</code>.
+* *pc-chord-rel-prev-bass:* (h-cpitch) - pc-chord relative to the previous bass note (mod 12).
+
+_Pitch-class set viewpoints_
+
+* *pc-set:* (h-cpitch) - Pitch-class set with duplicate pitch classes removed, in ascending order.
+* *pc-set-type:* (h-cpitch) - Normal form of the pitch-class set, expressed relative to its first element.
+* *pc-set-rel-bass:* (h-cpitch) - pc-set relative to the bass note (equivalent to pc-chord-type; called <code>vintcc</code> by Sears et al., 2018, 2019).
+* *pc-set-rel-prev-bass:* (h-cpitch) - pc-set relative to the previous bass note (mod 12).
+* *pc-set-rel-root:* (h-cpitch) - pc-set relative to the chord root (mod 12).
+
+_Bass viewpoints_
+
+* *bass-pc:* (h-cpitch) - Bass pitch class of the chord.
+* *bass-int:* (h-cpitch) - Interval between the current and previous bass pitch classes (mod 12).
+* *bass-pc-rel-root:* (h-cpitch) - Bass pitch class relative to the chord root (mod 12).
+
+_Root viewpoints_
+
+* *root-pc:* (h-cpitch) - Root pitch class of the chord, using Parncutt's model.
+* *root-int:* (h-cpitch) - Interval between the current and previous root pitch classes (mod 12).
+* *parn88-root:* (h-cpitch) - Root pitch class of the chord, using Parncutt's (1988) root-finding model.
+
+_Scale degree viewpoints_
+
+* *csdc:* (h-cpitch) - Chromatic scale degree combination, with doublings removed (corresponding to sd-chord in Figure 4.4).
+* *sd-set:* (h-cpitch) - Pitch-class set expressed as scale degrees relative to the prevailing tonic.
+* *bass-sd:* (h-cpitch) - Bass pitch class expressed as a scale degree relative to the prevailing tonic.
+* *root-sd:* (h-cpitch) - Chord root expressed as a scale degree relative to the prevailing tonic.
+
+_Sequential identity viewpoints_
+
+* *pi-chord-identity:* (h-cpitch) - Boolean indicating whether the chromatic pitches of the last two chords are identical.
+* *pc-chord-identity:* (h-cpitch) - Boolean indicating whether the pitch-class chords of the last two harmonic events are identical.
+* *pc-set-identity:* (h-cpitch) - Boolean indicating whether the pitch-class sets of the last two harmonic events are identical.
+
+_Sears et al. (2018, 2019)_
+
+* *vintcc:* (h-cpitch) - Vertical interval class combination from the lowest note, with doublings removed.
+
+_General Chord Type viewpoints (Giannis & Cambouropoulos, 2021)_
+
+* *gct-root:* (h-cpitch) - Root of the General Chord Type representation.
+* *gct-chord-type:* (h-cpitch) - Chord type of the General Chord Type representation.
+* *gct:* (h-cpitch) - General Chord Type representation of the chord.
 
 ## Test viewpoints 
 
