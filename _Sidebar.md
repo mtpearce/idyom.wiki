@@ -11,6 +11,9 @@
         + [[IDyOM Output]]
         + [[IDyOM Examples]] 
         + [[Segmentation]]
+        + [[Similarity]]
+        + [[Key-finding]]
+        + [[Generation]]
     - [[Troubleshooting]]
 * Developer documentation
     - [[Code Architecture]]
