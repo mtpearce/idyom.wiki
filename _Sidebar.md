@@ -12,7 +12,7 @@
         + [[IDyOM Examples]] 
         + [[Segmentation]]
         + [[Similarity]]
-        + [[Key-finding]]
+        + [[Key finding]]
         + [[Generation]]
     - [[Troubleshooting]]
 * Developer documentation
