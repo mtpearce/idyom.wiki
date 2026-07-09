@@ -30,11 +30,11 @@
     - You can copy and paste the text by opening “.emacs” with Notepad. If you can’t see the AppData folder on your Windows device, in File Explorer, select View > Show, then select Hidden items to view hidden files and folders. 
     - If the above copied and pasted text (using your own directory name for where quicklisp.lisp is saved) doesn’t work, specify the install location of sbcl on your device as follows:
 
-```
-   (load (expand-file-name "C:/Users/AdamA/quicklisp/slime-helper.el"))
-  ;; Replace "sbcl" with the path to your implementation
-  (setq inferior-lisp-program "C:/Program Files (x86)/Steel Bank Common Lisp/sbcl.exe")
-```
+    ```
+    (load (expand-file-name "C:/Users/AdamA/quicklisp/slime-helper.el"))
+    ;; Replace "sbcl" with the path to your implementation
+    (setq inferior-lisp-program "C:/Program Files (x86)/Steel Bank Common Lisp/sbcl.exe")
+    ```
 
      - Check the installation has been successful by opening Emacs, pressing Alt-x on your keyboard, and type “slime” in the terminal. Slime should confirm it has booted; you are now running SBCL in Emacs and can now type lisp commands to execute. For example, typing “(+ 2 3) to sum two numbers should give you an output of 5 when you press Enter.
 
