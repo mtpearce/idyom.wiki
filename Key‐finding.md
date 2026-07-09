@@ -2,6 +2,10 @@
 
 This app implements the Krumhansl-Schmuckler key-finding algorithm. It estimates the key of a composition by computing a duration-weighted pitch-class distribution and comparing that distribution with stored major and minor key profiles.
 
+This can be useful for corpora imported into the database without key information (e.g., from MIDI files). The key can be estimated and recorded in the database before running IDyOM to allow tonal viewpoints to be used.
+
+For an extension of IDyOM to estimate key via Bayesian inference see [Jackdaw](https://github.com/experiencedlisteners/jackdaw-tutorial/blob/master/3-complex-models.md#inferring-key). 
+
 Two top-level functions are provided:
 
 * <code>key-finding:find-key</code>: estimate the key of a single composition
