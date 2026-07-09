@@ -6,7 +6,7 @@ See also the tutorial: [https://github.com/mtpearce/idyom-tutorial](https://gith
 
 ## User documentation
 
-The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  For more information, see [Pearce (2005)](http://webprojects.eecs.qmul.ac.uk/marcusp/papers/Pearce2005.pdf) (thesis.pdf in the distribution) and [other related publications](http://webprojects.eecs.qmul.ac.uk/marcusp/index.php?page=1).
+The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  For more information, see [Pearce (2005)](https://www.marcus-pearce.com/assets/papers/Pearce2005.pdf), [Pearce (2025)](https://academic.oup.com/book/60588) and [other related publications](https://www.marcus-pearce.com/publications).
 
 * [[Installing and loading IDyOM and its prerequisites|Installation]]
 * [[Database management]]
