@@ -10,10 +10,12 @@
         + [[IDyOM Parameters]]
         + [[IDyOM Output]]
         + [[IDyOM Examples]] 
+    - Applying IDyOM beyond prediction
         + [[Segmentation]]
         + [[Similarity]]
         + [[Key‐finding]]
         + [[Generation]]
+    - [[Related software]]
     - [[Troubleshooting]]
 * Developer documentation
     - [[Code Architecture]]
