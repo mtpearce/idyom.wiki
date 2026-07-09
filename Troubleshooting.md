@@ -32,6 +32,20 @@ restarts (invokable by number or by possibly-abbreviated name):
 
 Then you have typed something that lisp doesn't like. Be sure to read the information and the restart options and enter the appropriate restart number - usually this is the one labelled <code>[ABORT]</code> but, depending on the situation, <code>[CONTINUE]</code> may also be useful.
 
+## SBCL running out of memory
+
+If SBCL dies with a message like "Heap exhausted during garbage collection." or "Heap exhausted, game over. Welcome to LDB, a low-level debugger for the Lisp runtime environment. ldb>" (if you are using Emacs this will appear in the *inferior-lisp* buffer).
+
+You can adjust the dynamic-space-size argument for SBCL to reflect the amount of physical memory on your machine (in bytes). 
+
+Here is an example of how to edit the line calling SBCL in the ~/.emacs file for 16GB of physical memory:
+
+```
+  (setq inferior-lisp-program "/usr/local/bin/sbcl --dynamic-space-size 16384")
+```
+
+See also the [SBCL Manual](https://www.sbcl.org/manual/#Runtime-Options-1) and [this Stack Overflow post](https://stackoverflow.com/questions/31821799/scbl-exception-heap-exhausted-during-garbage-collection). 
+
 ## Removing cached long-term models and resampling configurations
 
 If you have changed the data corresponding to a given dataset id (e.g., deleted the dataset and imported a different collection of music with the same dataset id), then you will need to regenerate the cached resampling configuration and long-term models. The easiest way to do this is simply to delete the old files, as they will be regenerated on the next run. The cached long-term models are stored in the directory <code>~/idyom/data/models/</code> while the resampling sets are stored in <code>~/idyom/data/resampling/</code>. Remember to save your resampling sets if you ever want to recreate exactly the same results as the data are randomly assigned to different folds in n-fold cross-validation when the resampling set is generated.
