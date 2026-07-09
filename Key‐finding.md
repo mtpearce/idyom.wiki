@@ -6,6 +6,8 @@ This can be useful for corpora imported into the database without key informatio
 
 For an extension of IDyOM to estimate key via Bayesian inference see [Jackdaw](https://github.com/experiencedlisteners/jackdaw-tutorial/blob/master/3-complex-models.md#inferring-key). 
 
+## Usage
+
 Two top-level functions are provided:
 
 * <code>key-finding:find-key</code>: estimate the key of a single composition
