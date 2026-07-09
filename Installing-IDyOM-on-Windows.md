@@ -48,36 +48,36 @@
     - Locate the “.sbclrc” file which should appear in your home directory (in our example: "C:\Users\AdamA\.sbclrc" and open it with Notepad or a text editor of your choice.
     - Place the following text into the .sbclrc file (using Notepad, Emacs, or a text editor of your choice), ensuring the locations of the relevant folders and files reflect where they exist on your Windows device:
 
-```
-(pushnew :windows *features*)
+    ```
+    (pushnew :windows *features*)
 
-;;; The following lines added by ql:add-to-init-file:
-#-quicklisp
-(let ((quicklisp-init (merge-pathnames "quicklisp/setup.lisp"
-                                       (user-homedir-pathname))))
-  (when (probe-file quicklisp-init)
-    (load quicklisp-init)))
+     ;;; The following lines added by ql:add-to-init-file:
+     #-quicklisp
+     (let ((quicklisp-init (merge-pathnames "quicklisp/setup.lisp"
+                                           (user-homedir-pathname))))
+      (when (probe-file quicklisp-init)
+        (load quicklisp-init)))
 
-;;; Load CLSQL by default
-(ql:quickload "clsql")
+    ;;; Load CLSQL by default
+    (ql:quickload "clsql")
     
-;;; IDyOM
-(defun start-idyom ()
-   (defvar *idyom-root* "c:/Users/AdamA/idyom/")
-   (defvar *idyom-message-detail-level* 1)
-   (ql:quickload "idyom")
+    ;;; IDyOM
+    (defun start-idyom ()
+    (defvar *idyom-root* "c:/Users/AdamA/idyom/")
+    (defvar *idyom-message-detail-level* 1)
+    (ql:quickload "idyom")
    
-   ;tell clsql where to search for mysql libs
-   (push #p"c:/_tools/sqlite/" CLSQL-SYS:*FOREIGN-LIBRARY-SEARCH-PATHS*)
+    ;tell clsql where to search for mysql libs
+    (push #p"c:/_tools/sqlite/" CLSQL-SYS:*FOREIGN-LIBRARY-SEARCH-PATHS*)
 
-   ;add mysql libs to clsql library path [apparent from code :]
-   (clsql:push-library-path "c:/_tools/sqlite/")
+    ;add mysql libs to clsql library path [apparent from code :]
+    (clsql:push-library-path "c:/_tools/sqlite/")
 
-   ;directly tell uffi to load mysqlclient shared library
-   (uffi:load-foreign-library "c:/_tools/sqlite/sqlite3.dll")
+    ;directly tell uffi to load mysqlclient shared library
+    (uffi:load-foreign-library "c:/_tools/sqlite/sqlite3.dll")
 
-   (clsql:connect '("c:/Users/AdamA/idyom/db/database.sqlite") :if-exists :old :database-type :sqlite3))
-```
+    (clsql:connect '("c:/Users/AdamA/idyom/db/database.sqlite") :if-exists :old :database-type :sqlite3))
+    ```
 
      - (Re)start Emacs, run slime again (Alt-x and type “slime” in the terminal), and type “(start-idyom)” which loads IDyOM and if it’s your first run will download the required third-party lisp libraries
      - Upon starting IDyOM for the first time only, type (db:initialise-database) to connect IDyOM to the location of your chosen database
