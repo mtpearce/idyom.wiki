@@ -1,9 +1,13 @@
-## IDyOM Windows Installation: Full Instructions
+## Introduction 
+
+This is a full set of instructions taken from a successful example of installing IDyOM on Windows. Note that the paths should be changed to reflect your home directory (i.e., replace "c:\Users\AdamA\" with something appropriate). 
+
+## Full Instructions
 
 * Download the Steel Bank Common Lisp (SBCL) .msi file [X86 Windows install, v2.3.2 used] and install SBCL via the installation wizard
         - Provide admin permissions for the installation program to run
 
-* Download Emacs [Windows emacs-29.4-installer.exe, or most recent version] and again, install the program via the installation wizard
+* Download Emacs from [GNU](https://www.gnu.org/software/emacs/download.html). This installation used Windows emacs-29.4-installer.exe but the most recent version is recommended. Again, install the program via the installation wizard. 
 
 * Install Quicklisp, using the full series of instructions below:
     - Create a new folder titled “quicklisp” in your home directory (e.g., "C:\Users\AdamA\quicklisp")
@@ -82,3 +86,11 @@
      - (Re)start Emacs, run slime again (Alt-x and type “slime” in the terminal), and type “(start-idyom)” which loads IDyOM and if it’s your first run will download the required third-party lisp libraries
      - Upon starting IDyOM for the first time only, type (db:initialise-database) to connect IDyOM to the location of your chosen database
 
+
+## Additional notes on Windows pathnames from Alexander Nguyen
+
+Windows users should know that the tilde symbol in paths not necessarily points to the home directory, but on recent Windows versions (since Vista, apparently) it uses the value of the Windows environment variable "%appdata%" (in my case: C:/Users/alexander/AppData) [see here](https://www.gnu.org/software/emacs/manual/html_node/emacs/Windows-HOME.html#Windows-HOME). By setting the environment variable HOME to the actual home directory path, one can change this behaviour: Emacs then uses the specified path. – If one doesn't want to set the HOME variable, one would find the .emacs file in the %appdata% directory; there one should modify the quicklisp-slime-helper's initialization code such that all tilde symbols are replaced with the corresponding absolute path. For example, Emacs would resolve "~/quicklisp/..." otherwise to the wrong directory (i.e., appdata).
+
+Windows users might want to know that SLIME may have issues when using paths containing whitespaces (no reliable reference found). For example, when modifying the inferior-lisp-program value, some manuals/tutorials ask to set the absolute path to sbcl. In my case, however, when installing sbcl with the official installer, sbcl was available in the command prompt without the need of specifying the absolute path, i.e. using "sbcl" in (setq inferior-lisp-program ...) was sufficient. If not, one must install sbcl into a directory, for which the absolute path contains no spaces.
+
+A last comment: Escaping paths on Windows is annoying, e.g. (defvar *idyom-root* "C:\\Users\\alexander\\idyom\\"). I wonder if there is some official workaround; apparently, one can write "C:/Users/alexander/idyom/".
