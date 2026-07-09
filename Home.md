@@ -1,12 +1,12 @@
-IDyOM (Information Dynamics of Music) is a system for constructing multiple-viewpoint, variable-order Markov models for predictive modelling of probabilistic structure in symbolic, sequential auditory domains such as music. IDyOM acquires knowledge about a domain through statistical learning and generates conditional probability distributions representing the estimated likelihood of each event in a sequence, plus associated information-theoretic measures, given the preceding context and prior short- and long-term training of the model.
+IDyOM (Information Dynamics of Music) is a system for constructing multiple-viewpoint, variable-order Markov models for predictive modelling of probabilistic structure in symbolic, sequential auditory domains such as music. IDyOM acquires knowledge about a domain through statistical learning and generates conditional probability distributions representing the estimated likelihood of each event in a sequence, plus associated information-theoretic measures, given the preceding context and prior short- and long-term training of the model. The code contains modules for music representation, predicting phrase boundaries, simulating perception of similarity and generation of auditory sequences.
 
-This wiki provides documentation for IDyOM users and developers.
+For more information, see [Pearce (2005)](https://www.marcus-pearce.com/assets/papers/Pearce2005.pdf), [Pearce (2025)](https://academic.oup.com/book/60588) and [other related publications](https://www.marcus-pearce.com/publications).
+
+This wiki provides documentation for IDyOM users and developers. The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  
 
 See also the tutorial: [https://github.com/mtpearce/idyom-tutorial](https://github.com/mtpearce/idyom-tutorial)
 
 ## User documentation
-
-The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gigamonkeys.com/book/), and familiarity with the system's purpose and underlying theory.  For more information, see [Pearce (2005)](https://www.marcus-pearce.com/assets/papers/Pearce2005.pdf), [Pearce (2025)](https://academic.oup.com/book/60588) and [other related publications](https://www.marcus-pearce.com/publications).
 
 * [[Installing and loading IDyOM and its prerequisites|Installation]]
 * [[Database management]]
