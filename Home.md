@@ -22,7 +22,7 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
     - [[Segmentation]]
     - [[Similarity]]
     - [[Generation]]
-    - [[Key%E2%80%90finding]]
+    - [[Key-finding]]
 
 * [[Troubleshooting]]
 
