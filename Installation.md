@@ -6,7 +6,9 @@
 4. (Optional) Install an SQL database - I recommend  [SQLite](http://www.sqlite.org/) which is already installed on most recent flavours of MacOS and Linux. See the [CLSQL Manual](http://clsql.b9.com/manual/) for information on other database systems you can use and how to access them from Common Lisp.
 5. Install and setup the IDyOM code itself.
 
-The following is a detailed description of each of these steps tested on MacOS 10.7.5 and Ubuntu 14.04 (GNU/Linux 3.13.0-24-generic x86_64). IDyOM has been successfully installed on Windows following a variation on the same basic steps but I don't have a Windows machine for verification (an alternative is to use a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box).
+The following is a detailed description of each of these steps tested on MacOS 10.7.5 and Ubuntu 14.04 (GNU/Linux 3.13.0-24-generic x86_64). 
+
+Following the same basic steps, IDyOM has been successfully [[installed on Windows]]. An alternative is to use a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box. 
 
 ## 1. Install SBCL
 
