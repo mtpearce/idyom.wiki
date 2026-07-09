@@ -1,4 +1,4 @@
-## Introduction 
+## Introduction 
 
 This is a full set of instructions taken from a successful example of installing IDyOM on Windows. Note that the paths should be changed to reflect your home directory (i.e., replace "c:\Users\AdamA\" with something appropriate). 
 
