@@ -21,8 +21,8 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
 * Applying IDyOM beyond prediction
     - [[Segmentation]]
     - [[Similarity]]
+    - [[Key‐finding]]
     - [[Generation]]
-    - [[Key-finding]]
 
 * [[Related software]]
 
