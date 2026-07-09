@@ -13,8 +13,8 @@
     - Applying IDyOM beyond prediction
         + [[Segmentation]]
         + [[Similarity]]
-        + [[Key‐finding]]
         + [[Generation]]
+        + [[Key‐finding]]
     - [[Related software]]
     - [[Troubleshooting]]
 * Developer documentation
