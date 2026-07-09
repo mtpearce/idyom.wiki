@@ -2,7 +2,7 @@ This is a list of ideas for future development of IDyOM.
 
 * General Features
     - allow prediction over more than one dataset in `idyom:idyom`
-    - modelling of harmonic movement (in development)
+    - ~~modelling of harmonic movement (in development)~~
     - stream segregation and polyphony
     - segmentation and modelling of abstract hierarchical groups to minimise IC 
     - audio input
