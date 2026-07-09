@@ -86,8 +86,7 @@ This is a full set of instructions taken from a successful example of installing
      - (Re)start Emacs, run slime again (Alt-x and type “slime” in the terminal), and type “(start-idyom)” which loads IDyOM and if it’s your first run will download the required third-party lisp libraries
      - Upon starting IDyOM for the first time only, type (db:initialise-database) to connect IDyOM to the location of your chosen database
 
-
-## Additional notes on Windows pathnames from Alexander Nguyen
+## Additional notes on Windows pathnames from Alexander Nguyen
 
 Windows users should know that the tilde symbol in paths not necessarily points to the home directory, but on recent Windows versions (since Vista, apparently) it uses the value of the Windows environment variable "%appdata%" (in my case: C:/Users/alexander/AppData) [see here](https://www.gnu.org/software/emacs/manual/html_node/emacs/Windows-HOME.html#Windows-HOME). By setting the environment variable HOME to the actual home directory path, one can change this behaviour: Emacs then uses the specified path. – If one doesn't want to set the HOME variable, one would find the .emacs file in the %appdata% directory; there one should modify the quicklisp-slime-helper's initialization code such that all tilde symbols are replaced with the corresponding absolute path. For example, Emacs would resolve "~/quicklisp/..." otherwise to the wrong directory (i.e., appdata).
 
