@@ -24,6 +24,8 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
     - [[Generation]]
     - [[Key-finding]]
 
+* [[Related software]]
+
 * [[Troubleshooting]]
 
 ## Developer documentation
