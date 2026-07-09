@@ -8,7 +8,7 @@
 
 The following is a detailed description of each of these steps tested on MacOS 10.7.5 and Ubuntu 14.04 (GNU/Linux 3.13.0-24-generic x86_64). 
 
-Following the same basic steps, IDyOM has been successfully [[installed on Windows]]. An alternative is to use a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box. 
+If you use Windows, the same basic steps can be used - see notes on [[Installing IDyOM on Windows]]. An alternative is to use a Linux distribution such as Ubuntu on a virtual machine such as Virtual Box. 
 
 ## 1. Install SBCL
 
