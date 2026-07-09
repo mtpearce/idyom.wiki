@@ -17,7 +17,12 @@ The IDyOM documentation assumes a basic knowledge of [Common Lisp](http://www.gi
     - [[IDyOM Parameters]]
     - [[IDyOM Output]]
     - [[IDyOM Examples]]
-    - [[Segmentation]]
+
+* Applying IDyOM beyond prediction
+- [[Segmentation]]
+- [[Similarity]]
+- [[Generation]]
+
 * [[Troubleshooting]]
 
 ## Developer documentation
